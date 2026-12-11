@@ -1,6 +1,8 @@
 
 // HTTP_COM.h : main header file for the PROJECT_NAME application
 //My first Git experiment
+//I implemented RSA encryption
+//I added another feature
 #pragma once
 
 #ifndef __AFXWIN_H__

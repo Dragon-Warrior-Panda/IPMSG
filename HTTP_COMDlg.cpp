@@ -205,7 +205,6 @@ bool CHTTP_COMDlg::SendUserMessage(CString sAddr, CString toAddr, CString msg, C
 	if (!hConnect)
 	{
 		WinHttpCloseHandle(hSession);
-		//m_strLog += "Http connect failed\r\n";
 		return false;
 	}
 
@@ -224,7 +223,6 @@ bool CHTTP_COMDlg::SendUserMessage(CString sAddr, CString toAddr, CString msg, C
 	{
 		WinHttpCloseHandle(hConnect);
 		WinHttpCloseHandle(hSession);
-		//m_strLog += "Open request failed.\r\n";
 		return false;
 	}
 
@@ -249,7 +247,6 @@ bool CHTTP_COMDlg::SendUserMessage(CString sAddr, CString toAddr, CString msg, C
 			hRequest,
 			NULL
 			);
-		//m_strLog += "sent response\r\n";
 	}
 	if (!result)
 	{
@@ -282,7 +279,6 @@ bool CHTTP_COMDlg::SendUserMessage(CString sAddr, CString toAddr, CString msg, C
 			&statusSize,
 			WINHTTP_NO_HEADER_INDEX
 			);
-		//m_strLog += "received response.\r\n";
 	}
 
 	// 9. Clean up
