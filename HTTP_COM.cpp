@@ -10,7 +10,6 @@
 #define new DEBUG_NEW
 #endif
 
-
 // CHTTP_COMApp
 
 BEGIN_MESSAGE_MAP(CHTTP_COMApp, CWinApp)
