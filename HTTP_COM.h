@@ -1,9 +1,5 @@
 
 // HTTP_COM.h : main header file for the PROJECT_NAME application
-//My first Git experiment
-//I implemented RSA encryption
-//I added another feature
-//I added rsa feature
 //I added aes feature
 #pragma once
 
